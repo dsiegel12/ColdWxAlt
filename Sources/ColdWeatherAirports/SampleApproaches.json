@@ -1,0 +1,80 @@
+{
+  "airports": [
+    { "id": "PAFA", "name": "Fairbanks International Airport", "elevationFeet": 434, "latitude": 64.815, "longitude": -147.856 },
+    { "id": "PANC", "name": "Ted Stevens Anchorage International", "elevationFeet": 151, "latitude": 61.174, "longitude": -149.996 },
+    { "id": "PABT", "name": "Bettles Airport", "elevationFeet": 647, "latitude": 66.914, "longitude": -151.529 },
+    { "id": "PABR", "name": "Wiley Post-Will Rogers Memorial (Utqiagvik)", "elevationFeet": 44, "latitude": 71.285, "longitude": -156.766 },
+    { "id": "KMSP", "name": "Minneapolis-Saint Paul International", "elevationFeet": 841, "latitude": 44.882, "longitude": -93.222 },
+    { "id": "KBTV", "name": "Burlington International Airport", "elevationFeet": 335, "latitude": 44.472, "longitude": -73.153 }
+  ],
+  "approaches": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "airportIdentifier": "PAFA",
+      "type": "ILS",
+      "runway": "2L",
+      "identifier": "ILS 2L",
+      "fixes": [
+        { "id": "00000000-0000-0000-0001-000000000001", "identifier": "PUMAA", "role": "IAF", "altitudeConstraint": { "atOrAbove": 4000 }, "sequenceNumber": 10 },
+        { "id": "00000000-0000-0000-0001-000000000002", "identifier": "AFARE", "role": "IF",  "altitudeConstraint": { "atOrAbove": 3000 }, "sequenceNumber": 20 },
+        { "id": "00000000-0000-0000-0001-000000000003", "identifier": "IGMAZ", "role": "FAF", "altitudeConstraint": { "at": 2000 },       "sequenceNumber": 30 },
+        { "id": "00000000-0000-0000-0001-000000000004", "identifier": "PAFAR", "role": "MAP", "altitudeConstraint": { "atOrAbove": 1080 },"sequenceNumber": 40 },
+        { "id": "00000000-0000-0000-0001-000000000005", "identifier": "MISSE", "role": "Missed", "altitudeConstraint": { "atOrAbove": 4000 }, "sequenceNumber": 50 }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "airportIdentifier": "PAFA",
+      "type": "RNAV",
+      "runway": "2L",
+      "identifier": "RNAV 2L",
+      "fixes": [
+        { "id": "00000000-0000-0000-0002-000000000001", "identifier": "PUMAA", "role": "IAF", "altitudeConstraint": { "atOrAbove": 4000 }, "sequenceNumber": 10 },
+        { "id": "00000000-0000-0000-0002-000000000002", "identifier": "KIRPU", "role": "Stepdown", "altitudeConstraint": { "atOrAbove": 3200 }, "sequenceNumber": 20 },
+        { "id": "00000000-0000-0000-0002-000000000003", "identifier": "IGMAZ", "role": "FAF", "altitudeConstraint": { "at": 2100 },       "sequenceNumber": 30 },
+        { "id": "00000000-0000-0000-0002-000000000004", "identifier": "RWYTH", "role": "MAP", "altitudeConstraint": { "atOrAbove": 1080 },"sequenceNumber": 40 }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "airportIdentifier": "PANC",
+      "type": "ILS",
+      "runway": "7R",
+      "identifier": "ILS 7R",
+      "fixes": [
+        { "id": "00000000-0000-0000-0003-000000000001", "identifier": "LEAPS", "role": "IAF", "altitudeConstraint": { "atOrAbove": 5000 }, "sequenceNumber": 10 },
+        { "id": "00000000-0000-0000-0003-000000000002", "identifier": "CANAB", "role": "Stepdown", "altitudeConstraint": { "atOrAbove": 3000 }, "sequenceNumber": 20 },
+        { "id": "00000000-0000-0000-0003-000000000003", "identifier": "SALME", "role": "FAF", "altitudeConstraint": { "at": 1700 },       "sequenceNumber": 30 },
+        { "id": "00000000-0000-0000-0003-000000000004", "identifier": "PAANC", "role": "MAP", "altitudeConstraint": { "atOrAbove": 200 }, "sequenceNumber": 40 },
+        { "id": "00000000-0000-0000-0003-000000000005", "identifier": "ENDUR", "role": "Missed", "altitudeConstraint": { "atOrAbove": 3000 }, "sequenceNumber": 50 }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "airportIdentifier": "KMSP",
+      "type": "ILS",
+      "runway": "30L",
+      "identifier": "ILS 30L",
+      "fixes": [
+        { "id": "00000000-0000-0000-0004-000000000001", "identifier": "ZUMBA", "role": "IAF", "altitudeConstraint": { "atOrAbove": 4000 }, "sequenceNumber": 10 },
+        { "id": "00000000-0000-0000-0004-000000000002", "identifier": "ABORR", "role": "IF",  "altitudeConstraint": { "atOrAbove": 3000 }, "sequenceNumber": 20 },
+        { "id": "00000000-0000-0000-0004-000000000003", "identifier": "MINSO", "role": "FAF", "altitudeConstraint": { "at": 2400 },       "sequenceNumber": 30 },
+        { "id": "00000000-0000-0000-0004-000000000004", "identifier": "MSPTD", "role": "MAP", "altitudeConstraint": { "atOrAbove": 858 }, "sequenceNumber": 40 },
+        { "id": "00000000-0000-0000-0004-000000000005", "identifier": "MSPMX", "role": "Missed", "altitudeConstraint": { "atOrAbove": 3000 }, "sequenceNumber": 50 }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "airportIdentifier": "KBTV",
+      "type": "ILS",
+      "runway": "1",
+      "identifier": "ILS 1",
+      "fixes": [
+        { "id": "00000000-0000-0000-0005-000000000001", "identifier": "BURLN", "role": "IAF", "altitudeConstraint": { "atOrAbove": 4000 }, "sequenceNumber": 10 },
+        { "id": "00000000-0000-0000-0005-000000000002", "identifier": "SNOWY", "role": "Stepdown", "altitudeConstraint": { "atOrAbove": 2300 }, "sequenceNumber": 20 },
+        { "id": "00000000-0000-0000-0005-000000000003", "identifier": "BTVFF", "role": "FAF", "altitudeConstraint": { "at": 1700 },       "sequenceNumber": 30 },
+        { "id": "00000000-0000-0000-0005-000000000004", "identifier": "BTVMP", "role": "MAP", "altitudeConstraint": { "atOrAbove": 362 }, "sequenceNumber": 40 }
+      ]
+    }
+  ]
+}

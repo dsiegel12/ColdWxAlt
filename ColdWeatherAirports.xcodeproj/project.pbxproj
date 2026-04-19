@@ -1,0 +1,556 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0122E88864CAFC512CA63BD3 /* CIFPParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1668FD90D5B45A9919934BDB /* CIFPParser.swift */; };
+		313C3AF8E4347B16EE411BEA /* ApproachDatabase.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD11428544DC75B8280DFF33 /* ApproachDatabase.swift */; };
+		417FEC6A857C543B91A7FE82 /* SampleApproaches.json in Resources */ = {isa = PBXBuildFile; fileRef = C11BB9669FD5E22B34D1ED6A /* SampleApproaches.json */; };
+		AC1234567890ABCDEF000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AC1234567890ABCDEF000002 /* Assets.xcassets */; };
+		5184ECEEFC6A521BDAC55D6F /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49AFB82C32BCBF7245D8BAE0 /* ContentView.swift */; };
+		52609FD61B735D135557A122 /* ApproachListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BF06E708F6F67C1C844BEA1 /* ApproachListView.swift */; };
+		6FE702A8BD52AB28BB3057C7 /* AirportSearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AC9FC543FEFF02586078BF7 /* AirportSearchView.swift */; };
+		89D814797CC4B3C854B63879 /* NavigationUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CD8C3019EDCFF555C14D521 /* NavigationUITests.swift */; };
+		8C599CDCB0FBC27BB339FAAC /* AIRACCycle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01726A5E841ABBB002BB9CA6 /* AIRACCycle.swift */; };
+		A473A8020DE0325E9A7C2DBF /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = E666DEF4DED4BC94108E6934 /* App.swift */; };
+		A8C0FF11136D29EDAC988BA6 /* ZipExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B950ABFC797BB064A9F2DB42 /* ZipExtractor.swift */; };
+		B298C0E9AE87A7AD025E9332 /* CIFPDownloadService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AAC9F9EFAEB507FE94B35B9 /* CIFPDownloadService.swift */; };
+		B5E5D06674D48D28F9387CE6 /* DataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7ADA47BACC2A611CE9BDBDC0 /* DataStore.swift */; };
+		BA236554C9788B65600AD21B /* ARINC424Fields.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A6692A196964CAD37D6B802 /* ARINC424Fields.swift */; };
+		D988F910913A0E679A9FE010 /* ColdWeatherCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19F80CE0E1F485D48FDBDE03 /* ColdWeatherCalculator.swift */; };
+		DA4F5C080FD76733BF9AA56B /* Airport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36DFF8126426FA37829127E9 /* Airport.swift */; };
+		DB2C00D5289DDC25C07E4D89 /* FixAltitudeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B74999FF795A8767D0230257 /* FixAltitudeView.swift */; };
+		FF829199A08B34725943FDB1 /* Approach.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B85E2FD9B618450B930B5B0 /* Approach.swift */; };
+		AA1234567890ABCDEF123401 /* DTPPParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1234567890ABCDEF123401 /* DTPPParser.swift */; };
+		EE1234567890ABCDEF123401 /* ColdWeatherAirportList.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF1234567890ABCDEF123401 /* ColdWeatherAirportList.swift */; };
+		CC1234567890ABCDEF123401 /* PlateOnlyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD1234567890ABCDEF123401 /* PlateOnlyView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		FDA56A1D9B507AAEDF1314D2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 305E13E7F9380C2F4407B356 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E45C0D2E05B2C1264A712E16;
+			remoteInfo = ColdWeatherAirports;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		01726A5E841ABBB002BB9CA6 /* AIRACCycle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIRACCycle.swift; sourceTree = "<group>"; };
+		1668FD90D5B45A9919934BDB /* CIFPParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CIFPParser.swift; sourceTree = "<group>"; };
+		19F80CE0E1F485D48FDBDE03 /* ColdWeatherCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColdWeatherCalculator.swift; sourceTree = "<group>"; };
+		36DFF8126426FA37829127E9 /* Airport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Airport.swift; sourceTree = "<group>"; };
+		3BF06E708F6F67C1C844BEA1 /* ApproachListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApproachListView.swift; sourceTree = "<group>"; };
+		49AFB82C32BCBF7245D8BAE0 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		5AAC9F9EFAEB507FE94B35B9 /* CIFPDownloadService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CIFPDownloadService.swift; sourceTree = "<group>"; };
+		5B85E2FD9B618450B930B5B0 /* Approach.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Approach.swift; sourceTree = "<group>"; };
+		5F8827895A9B12118C411DAF /* ColdWeatherAirports.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ColdWeatherAirports.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		62614B90C1F81AF22277A0C6 /* ColdWeatherAirportsUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ColdWeatherAirportsUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7A6692A196964CAD37D6B802 /* ARINC424Fields.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARINC424Fields.swift; sourceTree = "<group>"; };
+		7ADA47BACC2A611CE9BDBDC0 /* DataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataStore.swift; sourceTree = "<group>"; };
+		8CD8C3019EDCFF555C14D521 /* NavigationUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationUITests.swift; sourceTree = "<group>"; };
+		9AC9FC543FEFF02586078BF7 /* AirportSearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AirportSearchView.swift; sourceTree = "<group>"; };
+		AD11428544DC75B8280DFF33 /* ApproachDatabase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApproachDatabase.swift; sourceTree = "<group>"; };
+		B74999FF795A8767D0230257 /* FixAltitudeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FixAltitudeView.swift; sourceTree = "<group>"; };
+		B950ABFC797BB064A9F2DB42 /* ZipExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZipExtractor.swift; sourceTree = "<group>"; };
+		C11BB9669FD5E22B34D1ED6A /* SampleApproaches.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = SampleApproaches.json; sourceTree = "<group>"; };
+		AC1234567890ABCDEF000002 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C8D1FD17846C83B91C5E3C25 /* BridgingHeader.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BridgingHeader.h; sourceTree = "<group>"; };
+		E666DEF4DED4BC94108E6934 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		BB1234567890ABCDEF123401 /* DTPPParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DTPPParser.swift; sourceTree = "<group>"; };
+		FF1234567890ABCDEF123401 /* ColdWeatherAirportList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColdWeatherAirportList.swift; sourceTree = "<group>"; };
+		DD1234567890ABCDEF123401 /* PlateOnlyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlateOnlyView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1001B793C3B466BD9FC4E02B /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				7ADA47BACC2A611CE9BDBDC0 /* DataStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		2E39C348BC8218B8AA5786B3 /* ColdWeatherAirports */ = {
+			isa = PBXGroup;
+			children = (
+				E666DEF4DED4BC94108E6934 /* App.swift */,
+				C8D1FD17846C83B91C5E3C25 /* BridgingHeader.h */,
+				C11BB9669FD5E22B34D1ED6A /* SampleApproaches.json */,
+				AC1234567890ABCDEF000002 /* Assets.xcassets */,
+				FBCA9461B34576FE7F044C9F /* Calculator */,
+				45131FE7B9834A87CE6A4913 /* Database */,
+				EA992299965343F717FDBA5B /* Download */,
+				E2EF8D60335E187342734CF9 /* Models */,
+				521C4BC030683F3F5BF8079E /* Parsing */,
+				1001B793C3B466BD9FC4E02B /* Services */,
+				510CCF8973BAD3D1822AB5AE /* Views */,
+			);
+			name = ColdWeatherAirports;
+			path = Sources/ColdWeatherAirports;
+			sourceTree = "<group>";
+		};
+		3951236AFAA473DD67D179DB = {
+			isa = PBXGroup;
+			children = (
+				2E39C348BC8218B8AA5786B3 /* ColdWeatherAirports */,
+				E701E91BB42AE839A11AF205 /* UITests */,
+				6EBC9D77AEABA0B9886162E7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		45131FE7B9834A87CE6A4913 /* Database */ = {
+			isa = PBXGroup;
+			children = (
+				AD11428544DC75B8280DFF33 /* ApproachDatabase.swift */,
+			);
+			path = Database;
+			sourceTree = "<group>";
+		};
+		510CCF8973BAD3D1822AB5AE /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				9AC9FC543FEFF02586078BF7 /* AirportSearchView.swift */,
+				3BF06E708F6F67C1C844BEA1 /* ApproachListView.swift */,
+				49AFB82C32BCBF7245D8BAE0 /* ContentView.swift */,
+				B74999FF795A8767D0230257 /* FixAltitudeView.swift */,
+				DD1234567890ABCDEF123401 /* PlateOnlyView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		521C4BC030683F3F5BF8079E /* Parsing */ = {
+			isa = PBXGroup;
+			children = (
+				7A6692A196964CAD37D6B802 /* ARINC424Fields.swift */,
+				1668FD90D5B45A9919934BDB /* CIFPParser.swift */,
+				BB1234567890ABCDEF123401 /* DTPPParser.swift */,
+			);
+			path = Parsing;
+			sourceTree = "<group>";
+		};
+		6EBC9D77AEABA0B9886162E7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5F8827895A9B12118C411DAF /* ColdWeatherAirports.app */,
+				62614B90C1F81AF22277A0C6 /* ColdWeatherAirportsUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E2EF8D60335E187342734CF9 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				36DFF8126426FA37829127E9 /* Airport.swift */,
+				5B85E2FD9B618450B930B5B0 /* Approach.swift */,
+				FF1234567890ABCDEF123401 /* ColdWeatherAirportList.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		E701E91BB42AE839A11AF205 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				8CD8C3019EDCFF555C14D521 /* NavigationUITests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		EA992299965343F717FDBA5B /* Download */ = {
+			isa = PBXGroup;
+			children = (
+				01726A5E841ABBB002BB9CA6 /* AIRACCycle.swift */,
+				5AAC9F9EFAEB507FE94B35B9 /* CIFPDownloadService.swift */,
+				B950ABFC797BB064A9F2DB42 /* ZipExtractor.swift */,
+			);
+			path = Download;
+			sourceTree = "<group>";
+		};
+		FBCA9461B34576FE7F044C9F /* Calculator */ = {
+			isa = PBXGroup;
+			children = (
+				19F80CE0E1F485D48FDBDE03 /* ColdWeatherCalculator.swift */,
+			);
+			path = Calculator;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3C9E4237A180F48109D406E7 /* ColdWeatherAirportsUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BA5E09CCA4DC874F4F724884 /* Build configuration list for PBXNativeTarget "ColdWeatherAirportsUITests" */;
+			buildPhases = (
+				7E948AE4200F6859DBE0499D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D3708D5F550B7C5A24A415F3 /* PBXTargetDependency */,
+			);
+			name = ColdWeatherAirportsUITests;
+			packageProductDependencies = (
+			);
+			productName = ColdWeatherAirportsUITests;
+			productReference = 62614B90C1F81AF22277A0C6 /* ColdWeatherAirportsUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		E45C0D2E05B2C1264A712E16 /* ColdWeatherAirports */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D2D8D8F06D1B55AFE3BDFB86 /* Build configuration list for PBXNativeTarget "ColdWeatherAirports" */;
+			buildPhases = (
+				6ABAD48E379F971EB4E9196F /* Sources */,
+				F0A53DB682B7BDB4D1734C33 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ColdWeatherAirports;
+			packageProductDependencies = (
+			);
+			productName = ColdWeatherAirports;
+			productReference = 5F8827895A9B12118C411DAF /* ColdWeatherAirports.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		305E13E7F9380C2F4407B356 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					3C9E4237A180F48109D406E7 = {
+						TestTargetID = E45C0D2E05B2C1264A712E16;
+					};
+				};
+			};
+			buildConfigurationList = C5ADDE78E96C3E2E4EA31143 /* Build configuration list for PBXProject "ColdWeatherAirports" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 3951236AFAA473DD67D179DB;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6EBC9D77AEABA0B9886162E7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E45C0D2E05B2C1264A712E16 /* ColdWeatherAirports */,
+				3C9E4237A180F48109D406E7 /* ColdWeatherAirportsUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F0A53DB682B7BDB4D1734C33 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				417FEC6A857C543B91A7FE82 /* SampleApproaches.json in Resources */,
+				AC1234567890ABCDEF000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6ABAD48E379F971EB4E9196F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8C599CDCB0FBC27BB339FAAC /* AIRACCycle.swift in Sources */,
+				BA236554C9788B65600AD21B /* ARINC424Fields.swift in Sources */,
+				DA4F5C080FD76733BF9AA56B /* Airport.swift in Sources */,
+				6FE702A8BD52AB28BB3057C7 /* AirportSearchView.swift in Sources */,
+				A473A8020DE0325E9A7C2DBF /* App.swift in Sources */,
+				FF829199A08B34725943FDB1 /* Approach.swift in Sources */,
+				313C3AF8E4347B16EE411BEA /* ApproachDatabase.swift in Sources */,
+				52609FD61B735D135557A122 /* ApproachListView.swift in Sources */,
+				B298C0E9AE87A7AD025E9332 /* CIFPDownloadService.swift in Sources */,
+				0122E88864CAFC512CA63BD3 /* CIFPParser.swift in Sources */,
+				D988F910913A0E679A9FE010 /* ColdWeatherCalculator.swift in Sources */,
+				5184ECEEFC6A521BDAC55D6F /* ContentView.swift in Sources */,
+				B5E5D06674D48D28F9387CE6 /* DataStore.swift in Sources */,
+				DB2C00D5289DDC25C07E4D89 /* FixAltitudeView.swift in Sources */,
+				A8C0FF11136D29EDAC988BA6 /* ZipExtractor.swift in Sources */,
+				AA1234567890ABCDEF123401 /* DTPPParser.swift in Sources */,
+				CC1234567890ABCDEF123401 /* PlateOnlyView.swift in Sources */,
+				EE1234567890ABCDEF123401 /* ColdWeatherAirportList.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7E948AE4200F6859DBE0499D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				89D814797CC4B3C854B63879 /* NavigationUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D3708D5F550B7C5A24A415F3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E45C0D2E05B2C1264A712E16 /* ColdWeatherAirports */;
+			targetProxy = FDA56A1D9B507AAEDF1314D2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0DCD435F55F305637A38A05C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = edu.smith.ColdWeatherAirportsUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ColdWeatherAirports;
+			};
+			name = Release;
+		};
+		26E70786A1938DA165132167 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		34680F6142CC98D673B6AF27 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = SSG54U53J2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "ColdWx Alt";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"-lsqlite3",
+					"-lz",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = edu.smith.ColdWeatherAirports;
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = Sources/ColdWeatherAirports/BridgingHeader.h;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		9FEB7B85DCD0CA91BB47E52D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = edu.smith.ColdWeatherAirportsUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ColdWeatherAirports;
+			};
+			name = Debug;
+		};
+		C007981CDDB5782C597F020E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = SSG54U53J2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "ColdWx Alt";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"-lsqlite3",
+					"-lz",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = edu.smith.ColdWeatherAirports;
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = Sources/ColdWeatherAirports/BridgingHeader.h;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E9B84C7D494073275B9E6969 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BA5E09CCA4DC874F4F724884 /* Build configuration list for PBXNativeTarget "ColdWeatherAirportsUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9FEB7B85DCD0CA91BB47E52D /* Debug */,
+				0DCD435F55F305637A38A05C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C5ADDE78E96C3E2E4EA31143 /* Build configuration list for PBXProject "ColdWeatherAirports" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E9B84C7D494073275B9E6969 /* Debug */,
+				26E70786A1938DA165132167 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D2D8D8F06D1B55AFE3BDFB86 /* Build configuration list for PBXNativeTarget "ColdWeatherAirports" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C007981CDDB5782C597F020E /* Debug */,
+				34680F6142CC98D673B6AF27 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 305E13E7F9380C2F4407B356 /* Project object */;
+}
